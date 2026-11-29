@@ -1,43 +1,66 @@
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152F,55:4338CA,100:087E8B&amp;height=200&amp;section=header&amp;text=Suraj%20Sanap&amp;fontSize=62&amp;fontColor=FFFFFF&amp;fontAlignY=42" alt="Suraj Sanap">
+  <h1>Hi, I’m Suraj Sanap 👋</h1>
+  <p><strong>Associate Software Engineer at Amdocs · Pune, India</strong></p>
+  <p><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2700&amp;pause=1200&amp;color=7774DD&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=44&amp;repeat=false&amp;lines=Data+Engineering;Machine+Learning;AI-powered+applications" alt="Data engineering, machine learning, and AI-powered applications"></p>
+  <p>
+    <a href="https://surajsanap.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-4338CA?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Live portfolio"></a>
+    <a href="https://www.linkedin.com/in/surajsanap01/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+    <a href="https://drive.google.com/file/d/1K8eOZ_im9cDDkwatQ-bU47p72gHz6zIZ/view?usp=sharing"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-087E8B?style=for-the-badge" alt="Résumé"></a>
+  </p>
+</div>
 
-![2](https://github.com/user-attachments/assets/f36650f8-5da3-4799-ade3-9a5b9df9ff5e)
+## What I build
 
+I build data pipelines with Python and SQL and turn machine learning prototypes into apps people can use. At Amdocs, I work on enterprise applications and REST APIs with Java, Spring Boot, Angular, and MySQL. I earned my B.E. in Information Technology from Savitribai Phule Pune University in 2025.
 
+## Selected projects
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SurajSanap/Shadow"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/shadow.jpg" alt="Shadow project artwork"></a>
+      <h3><a href="https://github.com/SurajSanap/Shadow">Shadow</a></h3>
+      <p>A retrieval-augmented generation prototype for explainable answers that respect document access permissions.</p>
+      <strong>Python · LangChain · Streamlit</strong>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SurajSanap/College.ai-main"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/college-ai.jpg" alt="College.ai project artwork"></a>
+      <h3><a href="https://github.com/SurajSanap/College.ai-main">College.ai</a></h3>
+      <p>An AI toolkit for job applications with résumé analysis, ATS checks, and PDF chat.</p>
+      <strong>Gemini · LangChain · Streamlit</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SurajSanap/YumeLearn"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/yumelearn.jpg" alt="YumeLearn project artwork"></a>
+      <h3><a href="https://github.com/SurajSanap/YumeLearn">YumeLearn</a></h3>
+      <p>A Japanese study app with kana and kanji practice, listening quizzes, and AI feedback.</p>
+      <strong>Python · Streamlit · Gemini</strong>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SurajSanap/Cultivision"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/cultivision.jpg" alt="CultiVision project artwork"></a>
+      <h3><a href="https://github.com/SurajSanap/Cultivision">CultiVision</a></h3>
+      <p>A crop recommendation app that uses machine learning to turn soil and pest data into planting suggestions.</p>
+      <strong>Python · Flask · scikit-learn</strong>
+    </td>
+  </tr>
+</table>
 
-<br />
+[Explore the full Project Atlas](https://surajsanap.github.io/portfolio/#projects)
 
-I'm a passionate developer and Ai from India 🇮🇳, specializing in machine learning, generative AI, and software engineering.
+## Tools I work with
 
-**About me**
+![Python, Java, MySQL, Flask, Spring, Angular, React, and Git](https://skillicons.dev/icons?i=python,java,mysql,flask,spring,angular,react,git&perline=8)
 
-- 💼 Currently studying Bachelor of Engineering (IT) at Savitribai Phule Pune University, graduating in 2025.
-  
-- 🌱 Previously interned as a Data Analyst at 360iResearch.
-  
-- 📈 Built **College.ai** and **Farmer.ai**, leveraging AI to assist with job applications and crop recommendations, respectively.
+| Area | Tools |
+| --- | --- |
+| Data and machine learning | Python, SQL, scikit-learn |
+| AI applications | LangChain, Gemini, Streamlit |
+| Application development | Java, Spring Boot, Flask, Angular, React, MySQL |
 
-- ❤️ I love working with Python, Java, and building AI-powered tools and applications.
+## Try the portfolio
 
-- 💬 Ask me about anything [here](https://github.com/SurajSanap/SurajSanap/issues)
+The portfolio includes a filterable project gallery, an interactive Project Atlas, and cinematic themes. Press <kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>⌘</kbd>+<kbd>K</kbd> to jump to a project or section.
 
-
-<a href="https://github.com/SurajSanap/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=SurajSanap&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Suraj's github stats" /></a> | <a href="https://github.com/SurajSanap/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajSanap&layout=compact&theme=buefy&hide_border=true" /></a> 
-| ------------- | ------------- |
-
-#### Top Projects
-
-<a href="https://github.com/SurajSanap/College.ai-main">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=SurajSanap&repo=College.ai-main&theme=buefy" />
-</a>
-<a href="https://github.com/SurajSanap/Farmer.ai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=SurajSanap&repo=Farmer.ai&theme=buefy" />
-</a>
-
-<br />
-<br />
-
-
-<a href="https://www.linkedin.com/in/surajsanap01">
-
-</a> 
-
+[![Latest commit on the portfolio repository](https://img.shields.io/github/last-commit/SurajSanap/portfolio?style=flat-square&logo=github&label=Portfolio%20updated&color=4338CA)](https://github.com/SurajSanap/portfolio/commits) · [Browse the source](https://github.com/SurajSanap/portfolio) · [Get in touch](https://surajsanap.github.io/portfolio/#contact)
