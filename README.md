@@ -12,61 +12,78 @@
 
 I build data pipelines with Python and SQL and turn machine learning prototypes into apps people can use. At Amdocs, I work on enterprise applications and REST APIs with Java, Spring Boot, Angular, and MySQL. I earned my B.E. in Information Technology from Savitribai Phule Pune University in 2025.
 
-## Selected projects
+## Featured project · College.ai
+
+[![College.ai project artwork](https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/college-ai.jpg)](https://github.com/SurajSanap/College.ai-main)
+
+**An AI toolkit for the job search.** College.ai helps students review résumés, check them against applicant tracking systems, and ask questions about PDFs. It uses Gemini, LangChain, and Streamlit.
+
+[![Repository stars](https://img.shields.io/github/stars/SurajSanap/College.ai-main?style=flat-square&color=b97739)](https://github.com/SurajSanap/College.ai-main/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/College.ai-main?style=flat-square&color=427c87)](https://github.com/SurajSanap/College.ai-main/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/College.ai-main?style=flat-square&color=5469a0)](https://github.com/SurajSanap/College.ai-main/commits/main/)
+
+**226 commits credited to me · 18 GitHub contributors** <sub>(snapshot taken Nov 29, 2026)</sub>
+
+[My commits](https://github.com/SurajSanap/College.ai-main/commits/main/?author=SurajSanap) · [All commits](https://github.com/SurajSanap/College.ai-main/commits/main/) · [Pull requests](https://github.com/SurajSanap/College.ai-main/pulls?q=is%3Apr+is%3Amerged) · [Contributor graph](https://github.com/SurajSanap/College.ai-main/graphs/contributors) · [Try College.ai](https://collegeai.streamlit.app/)
+
+<details>
+<summary><strong>Meet the collaborators</strong></summary>
+
+Thanks to [Shraman-jain](https://github.com/Shraman-jain), [lassmara](https://github.com/lassmara), [DiptiSanap](https://github.com/DiptiSanap), [its-bhavya](https://github.com/its-bhavya), [asrithaMulugoju](https://github.com/asrithaMulugoju), and [everyone who contributed](https://github.com/SurajSanap/College.ai-main/graphs/contributors).
+
+</details>
+
+## More projects
+
+| Project | What it does | Repository activity |
+| --- | --- | --- |
+| [**Shadow**](https://github.com/SurajSanap/Shadow) | Permission-aware retrieval and explainable AI answers. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/Shadow?style=flat-square&color=b97739)](https://github.com/SurajSanap/Shadow/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/Shadow?style=flat-square&color=427c87)](https://github.com/SurajSanap/Shadow/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/Shadow?style=flat-square&color=5469a0)](https://github.com/SurajSanap/Shadow/commits/main/) [Commits](https://github.com/SurajSanap/Shadow/commits/main/) |
+| [**YumeLearn**](https://github.com/SurajSanap/YumeLearn) | Japanese character practice, listening quizzes, and AI feedback. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/YumeLearn?style=flat-square&color=b97739)](https://github.com/SurajSanap/YumeLearn/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/YumeLearn?style=flat-square&color=427c87)](https://github.com/SurajSanap/YumeLearn/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/YumeLearn?style=flat-square&color=5469a0)](https://github.com/SurajSanap/YumeLearn/commits/main/) [Commits](https://github.com/SurajSanap/YumeLearn/commits/main/) |
+| [**CultiVision**](https://github.com/SurajSanap/Cultivision) | Crop recommendations from soil and pest data. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/Cultivision?style=flat-square&color=b97739)](https://github.com/SurajSanap/Cultivision/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/Cultivision?style=flat-square&color=427c87)](https://github.com/SurajSanap/Cultivision/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/Cultivision?style=flat-square&color=5469a0)](https://github.com/SurajSanap/Cultivision/commits/main/) [Commits](https://github.com/SurajSanap/Cultivision/commits/main/) |
+| [**IndShield**](https://github.com/SurajSanap/IndShield) | Real-time workplace safety detection using computer vision. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/IndShield?style=flat-square&color=b97739)](https://github.com/SurajSanap/IndShield/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/IndShield?style=flat-square&color=427c87)](https://github.com/SurajSanap/IndShield/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/IndShield?style=flat-square&color=5469a0)](https://github.com/SurajSanap/IndShield/commits/main/) [Commits](https://github.com/SurajSanap/IndShield/commits/main/) |
+| [**My Future Stock**](https://github.com/SurajSanap/My-Future-Stock) | A Flask app that explores stock-price forecasting with regression. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/My-Future-Stock?style=flat-square&color=b97739)](https://github.com/SurajSanap/My-Future-Stock/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/My-Future-Stock?style=flat-square&color=427c87)](https://github.com/SurajSanap/My-Future-Stock/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/My-Future-Stock?style=flat-square&color=5469a0)](https://github.com/SurajSanap/My-Future-Stock/commits/main/) [Commits](https://github.com/SurajSanap/My-Future-Stock/commits/main/) |
+| [**Portfolio**](https://github.com/SurajSanap/portfolio) | Project Atlas, quick search, and cinematic themes. | [![Repository stars](https://img.shields.io/github/stars/SurajSanap/portfolio?style=flat-square&color=b97739)](https://github.com/SurajSanap/portfolio/stargazers) [![Repository forks](https://img.shields.io/github/forks/SurajSanap/portfolio?style=flat-square&color=427c87)](https://github.com/SurajSanap/portfolio/forks) [![Latest repository commit](https://img.shields.io/github/last-commit/SurajSanap/portfolio?style=flat-square&color=5469a0)](https://github.com/SurajSanap/portfolio/commits/main/) [Commits](https://github.com/SurajSanap/portfolio/commits/main/) |
+
+[Explore the full Project Atlas](https://surajsanap.github.io/portfolio/#projects)
+
+## Tools I work with
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/SurajSanap/Shadow"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/shadow.jpg" alt="Shadow project artwork"></a>
-      <h3><a href="https://github.com/SurajSanap/Shadow">Shadow</a></h3>
-      <p>A retrieval-augmented generation prototype for explainable answers that respect document access permissions.</p>
-      <strong>Python · LangChain · Streamlit</strong>
+      <h3>Data &amp; machine learning</h3>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,mysql,sklearn&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=python,mysql,sklearn&amp;theme=light" alt="Python, MySQL, scikit-learn">
+      </picture>
+      <p>Data pipelines, SQL, and model development.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/SurajSanap/College.ai-main"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/college-ai.jpg" alt="College.ai project artwork"></a>
-      <h3><a href="https://github.com/SurajSanap/College.ai-main">College.ai</a></h3>
-      <p>An AI toolkit for job applications with résumé analysis, ATS checks, and PDF chat.</p>
-      <strong>Gemini · LangChain · Streamlit</strong>
+      <h3>AI applications</h3>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,sqlite,flask&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=python,sqlite,flask&amp;theme=light" alt="Python, SQLite, Flask">
+      </picture>
+      <p>I also use LangChain, Gemini, and Streamlit for AI apps.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/SurajSanap/YumeLearn"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/yumelearn.jpg" alt="YumeLearn project artwork"></a>
-      <h3><a href="https://github.com/SurajSanap/YumeLearn">YumeLearn</a></h3>
-      <p>A Japanese study app with kana and kanji practice, listening quizzes, and AI feedback.</p>
-      <strong>Python · Streamlit · Gemini</strong>
+      <h3>Backend engineering</h3>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,git&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=java,spring,git&amp;theme=light" alt="Java, Spring, Git">
+      </picture>
+      <p>REST APIs, Spring Boot services, and version control.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/SurajSanap/Cultivision"><img width="100%" src="https://raw.githubusercontent.com/SurajSanap/portfolio/gh-pages/project-thumbnails/default/cultivision.jpg" alt="CultiVision project artwork"></a>
-      <h3><a href="https://github.com/SurajSanap/Cultivision">CultiVision</a></h3>
-      <p>A crop recommendation app that uses machine learning to turn soil and pest data into planting suggestions.</p>
-      <strong>Python · Flask · scikit-learn</strong>
+      <h3>Frontend development</h3>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,js&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=angular,react,js&amp;theme=light" alt="Angular, React, JavaScript">
+      </picture>
+      <p>Web interfaces for enterprise apps and personal projects.</p>
     </td>
   </tr>
 </table>
-
-[Explore the full Project Atlas](https://surajsanap.github.io/portfolio/#projects)
-
-<details>
-<summary>🛰️ Open the project field notes</summary>
-
-| If you’re curious about… | Start here |
-| --- | --- |
-| Document access in AI search | [Shadow](https://github.com/SurajSanap/Shadow) explores how retrieval can respect document permissions. |
-| Getting feedback on a résumé | [College.ai](https://collegeai.streamlit.app/) includes résumé analysis and ATS checks. |
-| Learning to recognize Japanese characters | [YumeLearn](https://yumelearn.streamlit.app/) has Hiragana, Katakana, and Kanji practice. |
-
-</details>
-
-## Tools I work with
-
-![Python, Java, MySQL, Flask, Spring, Angular, React, and Git](https://skillicons.dev/icons?i=python,java,mysql,flask,spring,angular,react,git&perline=8)
-
-| Area | Tools |
-| --- | --- |
-| Data and machine learning | Python, SQL, scikit-learn |
-| AI applications | LangChain, Gemini, Streamlit |
-| Application development | Java, Spring Boot, Flask, Angular, React, MySQL |
 
 ## Try the portfolio
 
@@ -79,4 +96,4 @@ Open [the portfolio](https://surajsanap.github.io/portfolio/), choose **Themes**
 
 </details>
 
-[![Latest commit on the portfolio repository](https://img.shields.io/github/last-commit/SurajSanap/portfolio?style=flat-square&logo=github&label=Portfolio%20updated&color=4338CA)](https://github.com/SurajSanap/portfolio/commits) · [Browse the source](https://github.com/SurajSanap/portfolio) · [Get in touch](https://surajsanap.github.io/portfolio/#contact)
+[Get in touch](https://surajsanap.github.io/portfolio/#contact)

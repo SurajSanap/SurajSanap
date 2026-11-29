@@ -29,6 +29,9 @@
     <clipPath id="frame"><rect width="960" height="320" rx="24"/></clipPath>
   </defs>
   <style>
+    .title-text { animation: title-in .85s ease-out both; }
+    .subtitle { animation-delay: .2s; }
+    @keyframes title-in { from { opacity: 0; transform: translateY(7px); } }
     .glow { animation: glow 7s ease-in-out infinite alternate; }
     .spark { animation: twinkle 4s ease-in-out infinite alternate; }
     .late { animation-delay: -2s; }
@@ -39,7 +42,7 @@
     @keyframes drift { to { transform: translate(11px, -6px); } }
     @keyframes flyby { from { stroke-dashoffset: 46; } to { stroke-dashoffset: -720; } }
     @media (prefers-reduced-motion: reduce) {
-      .glow, .spark, .craft, .trail { animation: none; }
+      .glow, .spark, .craft, .trail, .title-text { animation: none; }
     }
   </style>
   <g clip-path="url(#frame)">
@@ -79,8 +82,8 @@
     </g>
     <path d="M48 80h34" stroke="#f6a57c" stroke-width="2"/>
     <text x="94" y="85" fill="#ffe0bc" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">PUNE, INDIA</text>
-    <text x="44" y="166" fill="#f2f5fa" font-family="system-ui, sans-serif" font-size="59" font-weight="700">Suraj Sanap</text>
-    <text x="48" y="211" fill="#b5cedd" font-family="ui-monospace, Consolas, monospace" font-size="16">Data Engineering / Machine Learning / AI</text>
+    <text class="title-text" x="44" y="166" fill="#f2f5fa" font-family="system-ui, sans-serif" font-size="59" font-weight="750" letter-spacing="-2">Suraj Sanap</text>
+    <text class="title-text subtitle" x="48" y="211" fill="#b5cedd" font-family="ui-monospace, Consolas, monospace" font-size="16">Data Engineering / Machine Learning / AI</text>
   </g>
   <rect x=".5" y=".5" width="959" height="319" rx="24" fill="none" stroke="#7292aa" stroke-opacity=".42"/>
 </svg>
