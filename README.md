@@ -1,8 +1,6 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152F,55:4338CA,100:087E8B&amp;height=200&amp;section=header&amp;text=Suraj%20Sanap&amp;fontSize=62&amp;fontColor=FFFFFF&amp;fontAlignY=42" alt="Suraj Sanap">
-  <h1>Hi, I’m Suraj Sanap 👋</h1>
+  <h1><img width="100%" src="./profile-orbit.svg" alt="Suraj Sanap"></h1>
   <p><strong>Associate Software Engineer at Amdocs · Pune, India</strong></p>
-  <p><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2700&amp;pause=1200&amp;color=7774DD&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=44&amp;repeat=false&amp;lines=Data+Engineering;Machine+Learning;AI-powered+applications" alt="Data engineering, machine learning, and AI-powered applications"></p>
   <p>
     <a href="https://surajsanap.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-4338CA?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Live portfolio"></a>
     <a href="https://www.linkedin.com/in/surajsanap01/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -49,6 +47,17 @@ I build data pipelines with Python and SQL and turn machine learning prototypes 
 
 [Explore the full Project Atlas](https://surajsanap.github.io/portfolio/#projects)
 
+<details>
+<summary>🛰️ Open the project field notes</summary>
+
+| If you’re curious about… | Start here |
+| --- | --- |
+| Document access in AI search | [Shadow](https://github.com/SurajSanap/Shadow) explores how retrieval can respect document permissions. |
+| Getting feedback on a résumé | [College.ai](https://collegeai.streamlit.app/) includes résumé analysis and ATS checks. |
+| Learning to recognize Japanese characters | [YumeLearn](https://yumelearn.streamlit.app/) has Hiragana, Katakana, and Kanji practice. |
+
+</details>
+
 ## Tools I work with
 
 ![Python, Java, MySQL, Flask, Spring, Angular, React, and Git](https://skillicons.dev/icons?i=python,java,mysql,flask,spring,angular,react,git&perline=8)
@@ -62,5 +71,12 @@ I build data pipelines with Python and SQL and turn machine learning prototypes 
 ## Try the portfolio
 
 The portfolio includes a filterable project gallery, an interactive Project Atlas, and cinematic themes. Press <kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>⌘</kbd>+<kbd>K</kbd> to jump to a project or section.
+
+<details>
+<summary>🍿 Reveal the cinematic easter egg</summary>
+
+Open [the portfolio](https://surajsanap.github.io/portfolio/), choose **Themes**, and select **Infinity War**. The page dissolves into dust. Press <kbd>Esc</kbd> or choose **Restore Portfolio** to bring it back. Select the active theme again to replay the scene.
+
+</details>
 
 [![Latest commit on the portfolio repository](https://img.shields.io/github/last-commit/SurajSanap/portfolio?style=flat-square&logo=github&label=Portfolio%20updated&color=4338CA)](https://github.com/SurajSanap/portfolio/commits) · [Browse the source](https://github.com/SurajSanap/portfolio) · [Get in touch](https://surajsanap.github.io/portfolio/#contact)
