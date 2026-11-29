@@ -1,82 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title description">
-  <title id="title">Suraj Sanap — animated portfolio header</title>
-  <desc id="description">A swept-wing shuttle passes an indigo planet as teal signals converge beside Suraj Sanap’s name.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title description">
+  <title id="title">Suraj Sanap</title>
+  <desc id="description">A copper eclipse with a glowing crescent, a swept-wing spacecraft, and stars over a deep blue horizon.</desc>
   <defs>
-    <linearGradient id="space" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#080d20"/>
-      <stop offset="1" stop-color="#211650"/>
-    </linearGradient>
-    <radialGradient id="planet" cx=".34" cy=".28" r=".76">
-      <stop stop-color="#72ece3"/>
-      <stop offset=".38" stop-color="#3f78ae"/>
-      <stop offset=".72" stop-color="#383178"/>
-      <stop offset="1" stop-color="#121330"/>
+    <radialGradient id="sky" cx="78%" cy="51%" r="73%">
+      <stop stop-color="#283755"/>
+      <stop offset=".48" stop-color="#14253c"/>
+      <stop offset="1" stop-color="#070f1f"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#aebfff" stroke-opacity=".11"/>
-    </pattern>
-    <linearGradient id="trail">
-      <stop stop-color="#8071ef" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#8cfff1"/>
+    <radialGradient id="halo">
+      <stop offset=".64" stop-color="#ffbd83" stop-opacity="0"/>
+      <stop offset=".77" stop-color="#ffbd83" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ffbd83" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crescent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop stop-color="#b44552"/>
+      <stop offset=".5" stop-color="#f39765"/>
+      <stop offset="1" stop-color="#ffdfad"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="960" height="300" rx="24"/></clipPath>
+    <radialGradient id="shadow" cx="29%" cy="70%">
+      <stop stop-color="#101a2d"/>
+      <stop offset="1" stop-color="#2b3448"/>
+    </radialGradient>
+    <linearGradient id="flight">
+      <stop stop-color="#8be4f2" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#8be4f2" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fbeacf" stop-opacity=".08"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="320" rx="24"/></clipPath>
   </defs>
   <style>
-    .pulse { stroke-dasharray: 14 360; animation: travel 4s linear infinite; }
-    .pulse2 { animation-delay: -1.4s; }
-    .pulse3 { animation-delay: -2.8s; }
-    .beacon { transform-origin: 764px 155px; animation: beacon 3s ease-out infinite; }
-    .star { animation: twinkle 3.5s ease-in-out infinite alternate; }
-    .star2 { animation-delay: -1.7s; }
-    @keyframes travel { to { stroke-dashoffset: -374; } }
-    @keyframes beacon { 0% { transform: scale(.9); opacity: .65; } 85%, 100% { transform: scale(2.1); opacity: 0; } }
-    @keyframes twinkle { from { opacity: .35; } to { opacity: 1; } }
+    .glow { animation: glow 7s ease-in-out infinite alternate; }
+    .spark { animation: twinkle 4s ease-in-out infinite alternate; }
+    .late { animation-delay: -2s; }
+    .craft { animation: drift 5s ease-in-out infinite alternate; }
+    .trail { stroke-dasharray: 46 720; animation: flyby 8s linear infinite; }
+    @keyframes glow { from { opacity: .62; } to { opacity: 1; } }
+    @keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
+    @keyframes drift { to { transform: translate(11px, -6px); } }
+    @keyframes flyby { from { stroke-dashoffset: 46; } to { stroke-dashoffset: -720; } }
     @media (prefers-reduced-motion: reduce) {
-      .pulse, .beacon, .star { animation: none; }
+      .glow, .spark, .craft, .trail { animation: none; }
     }
   </style>
   <g clip-path="url(#frame)">
-    <path fill="url(#space)" d="M0 0h960v300H0z"/>
-    <path fill="url(#grid)" d="M480 0h480v300H480z"/>
-    <g fill="#b3fdff">
-      <circle class="star" cx="585" cy="38" r="2"/>
-      <circle class="star star2" cx="872" cy="58" r="2.7"/>
-      <circle class="star" cx="934" cy="152" r="1.8"/>
-      <circle class="star star2" cx="884" cy="248" r="2.2"/>
-      <circle class="star" cx="620" cy="249" r="1.8"/>
+    <rect width="960" height="320" fill="url(#sky)"/>
+    <g fill="#b4d3e8">
+      <circle cx="486" cy="69" r="1.3"/><circle cx="530" cy="99" r="1"/>
+      <circle cx="566" cy="35" r="1.5"/><circle cx="655" cy="31" r="1"/>
+      <circle cx="843" cy="42" r="1.4"/><circle cx="920" cy="67" r="1"/>
+      <circle cx="902" cy="138" r="1.4"/><circle cx="935" cy="200" r="1.6"/>
+      <circle cx="842" cy="272" r="1.3"/><circle cx="899" cy="281" r="1"/>
+      <circle cx="692" cy="287" r="1.1"/><circle cx="538" cy="213" r="1.2"/>
     </g>
-    <ellipse cx="764" cy="155" rx="159" ry="51" transform="rotate(-21 764 155)" fill="none" stroke="#9284e3" stroke-opacity=".44"/>
-    <ellipse cx="764" cy="155" rx="183" ry="75" transform="rotate(-21 764 155)" fill="none" stroke="#b0a2f7" stroke-opacity=".25" stroke-dasharray="3 7"/>
-    <circle cx="764" cy="155" r="78" fill="url(#planet)" stroke="#a8e3ff" stroke-opacity=".55"/>
-    <path d="M632 224c30 18 115 5 194-29 51-22 91-49 105-70" fill="none" stroke="url(#trail)" stroke-width="2"/>
-    <g fill="none" stroke="#8cfff1" stroke-width="1.4">
-      <defs>
-        <path id="route1" d="M444 78h72l48 48h126l74 29"/>
-        <path id="route2" d="M444 155h320"/>
-        <path id="route3" d="M444 230h72l48-48h126l74-27"/>
-      </defs>
-      <use href="#route1" opacity=".3"/>
-      <use href="#route2" opacity=".3"/>
-      <use href="#route3" opacity=".3"/>
-      <use href="#route1" class="pulse" stroke-width="4"/>
-      <use href="#route2" class="pulse pulse2" stroke-width="4"/>
-      <use href="#route3" class="pulse pulse3" stroke-width="4"/>
-      <circle class="beacon" cx="764" cy="155" r="12"/>
+    <g fill="#ffddb0">
+      <path class="spark" d="M580 63l1.8 6.2L588 71l-6.2 1.8L580 79l-1.8-6.2L572 71l6.2-1.8Z"/>
+      <path class="spark late" d="M880 90l1.5 4.5L886 96l-4.5 1.5L880 102l-1.5-4.5L874 96l4.5-1.5Z"/>
+      <path class="spark" d="M626 243l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
     </g>
-    <circle cx="764" cy="155" r="5" fill="#e1fffb"/>
-    <g transform="translate(888 103) rotate(-26)">
-      <path d="M-22 0H-40" fill="none" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M25 0 7 6-11 19-16 18-11 7-23 9-19 0-23-9-11-7-16-18-11-19 7-6Z"
-        fill="#d4e5ff" stroke="#131935" stroke-width="1.5" stroke-linejoin="round"/>
-      <path d="M16 0 3 4-5 0 3-4Z" fill="#413878"/>
-      <path d="M-20 2h8m-8-4h8" fill="none" stroke="#087e8b" stroke-width="1.7" stroke-linecap="round"/>
+    <circle class="glow" cx="741" cy="153" r="140" fill="url(#halo)"/>
+    <circle cx="741" cy="153" r="100" fill="url(#shadow)"/>
+    <path d="M675 78a100 100 0 1 1 27 167C841 211 828 88 675 78Z" fill="url(#crescent)"/>
+    <path d="M675 78a100 100 0 0 1 164 57" fill="none" stroke="#fff1cb" stroke-opacity=".85" stroke-width="1.4"/>
+    <g fill="none" stroke="#89a4c2" stroke-opacity=".16">
+      <path d="M656 158q58 26 134-37"/>
+      <path d="M660 178q61 21 132-39"/>
+      <path d="M668 198q53 16 115-29"/>
     </g>
-    <g font-family="ui-monospace, Consolas, monospace" fill="#a0ddd9" font-size="14" letter-spacing="2">
-      <text x="45" y="66">PUNE, INDIA</text>
-      <text x="45" y="218">DATA ENGINEERING</text>
-      <text x="45" y="244">MACHINE LEARNING · AI</text>
+    <path id="flightpath" d="M484 284c96 13 217-13 327-72 78-41 132-91 153-138" fill="none" stroke="url(#flight)" stroke-width="1.5"/>
+    <use href="#flightpath" class="trail" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(850 189) rotate(-33)">
+      <g class="craft">
+        <path d="M-26 0h-28" fill="none" stroke="#7ddfe9" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+        <path d="M30 0 8 7-10 19-10 10-25 7-19 0-25-7-10-10-10-19 8-7Z"
+          fill="#e6eef6" stroke="#18263e" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M20 0 5 4-3 0 5-4Z" fill="#266175"/>
+        <path d="M-19-3h9m-9 6h9" fill="none" stroke="#e59363" stroke-width="1.7" stroke-linecap="round"/>
+      </g>
     </g>
-    <text x="42" y="152" fill="#f8f8ff" font-family="system-ui, sans-serif" font-size="58" font-weight="700">Suraj Sanap</text>
+    <path d="M48 80h34" stroke="#f6a57c" stroke-width="2"/>
+    <text x="94" y="85" fill="#ffe0bc" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">PUNE, INDIA</text>
+    <text x="44" y="166" fill="#f2f5fa" font-family="system-ui, sans-serif" font-size="59" font-weight="700">Suraj Sanap</text>
+    <text x="48" y="211" fill="#b5cedd" font-family="ui-monospace, Consolas, monospace" font-size="16">Data Engineering / Machine Learning / AI</text>
   </g>
-  <rect x=".5" y=".5" width="959" height="299" rx="24" fill="none" stroke="#7774bd" stroke-opacity=".6"/>
+  <rect x=".5" y=".5" width="959" height="319" rx="24" fill="none" stroke="#7292aa" stroke-opacity=".42"/>
 </svg>
