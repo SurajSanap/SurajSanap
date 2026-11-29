@@ -50,36 +50,40 @@ Thanks to [Shraman-jain](https://github.com/Shraman-jain), [lassmara](https://gi
   <tr>
     <td width="50%" valign="top">
       <h3>Data &amp; machine learning</h3>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,mysql,sklearn&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=python,mysql,sklearn&amp;theme=light" alt="Python, MySQL, scikit-learn">
-      </picture>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=python&amp;theme=light" alt="Python"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=mysql&amp;theme=light" alt="MySQL"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sklearn&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=sklearn&amp;theme=light" alt="scikit-learn"></picture>
+      </p>
       <p>Data pipelines, SQL, and model development.</p>
     </td>
     <td width="50%" valign="top">
       <h3>AI applications</h3>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,sqlite,flask&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=python,sqlite,flask&amp;theme=light" alt="Python, SQLite, Flask">
-      </picture>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=python&amp;theme=light" alt="Python"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=sqlite&amp;theme=light" alt="SQLite"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=flask&amp;theme=light" alt="Flask"></picture>
+      </p>
       <p>I also use LangChain, Gemini, and Streamlit for AI apps.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Backend engineering</h3>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,git&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=java,spring,git&amp;theme=light" alt="Java, Spring, Git">
-      </picture>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=java&amp;theme=light" alt="Java"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=spring&amp;theme=light" alt="Spring"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=git&amp;theme=light" alt="Git"></picture>
+      </p>
       <p>REST APIs, Spring Boot services, and version control.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Frontend development</h3>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,js&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=angular,react,js&amp;theme=light" alt="Angular, React, JavaScript">
-      </picture>
+      <p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=angular&amp;theme=light" alt="Angular"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=react&amp;theme=light" alt="React"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&amp;theme=dark"><img width="44" height="44" src="https://skillicons.dev/icons?i=js&amp;theme=light" alt="JavaScript"></picture>
+      </p>
       <p>Web interfaces for enterprise apps and personal projects.</p>
     </td>
   </tr>
