@@ -12,6 +12,8 @@
 
 **I build data pipelines with Python and SQL and turn machine learning prototypes into apps people can use.** At Amdocs, I build enterprise applications and REST APIs with Java, Spring Boot, Angular, and MySQL. I earned my B.E. in Information Technology from Savitribai Phule Pune University in 2025.
 
+<iframe src="https://github.com/sponsors/SurajSanap/card" title="Sponsor SurajSanap" height="225" width="600" style="border: 0;"></iframe>
+
 ## Featured project
 
 **College.ai is an AI toolkit for the job search.** Students can **review a résumé**, **check it against an applicant tracking system**, or **ask questions about a PDF**. Built with Gemini, LangChain, and Streamlit.
