@@ -12,7 +12,12 @@
 
 **I build data pipelines with Python and SQL and turn machine learning prototypes into apps people can use.** At Amdocs, I build enterprise applications and REST APIs with Java, Spring Boot, Angular, and MySQL. I earned my B.E. in Information Technology from Savitribai Phule Pune University in 2025.
 
-<iframe src="https://github.com/sponsors/SurajSanap/card" title="Sponsor SurajSanap" height="225" width="600" style="border: 0;"></iframe>
+## Support my work
+
+If one of my projects helped you, you can support my work here. ☕
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/SurajSanap)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/surajsanap17581)
 
 ## Featured project
 
